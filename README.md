@@ -19,12 +19,12 @@ Quá trình thiết kế áp dụng cách tiếp cận lấy người dùng làm
 
 ## 5. Tiến độ thực hiện
 - [x] Tìm hiểu tài liệu liên quan.
-- [ ] Khảo sát và phỏng vấn sinh viên.
-- [ ] Phân tích kết quả và xác định yêu cầu.
-- [ ] Thiết kế cấu trúc thông tin và wireframe.
-- [ ] Xây dựng prototype trên Figma.
-- [ ] Đánh giá và điều chỉnh prototype.
-- [ ] Hoàn thiện báo cáo đồ án.
+- [x] Khảo sát và phỏng vấn sinh viên.
+- [x] Phân tích kết quả và xác định yêu cầu.
+- [x] Thiết kế cấu trúc thông tin và wireframe.
+- [x] Xây dựng prototype trên Figma.
+- [x] Đánh giá và điều chỉnh prototype.
+- [x] Hoàn thiện báo cáo đồ án.
 
 ## 6. Sản phẩm
 - **Prototype Figma:** Cập nhật sau khi hoàn thành.
