@@ -27,7 +27,7 @@ Quá trình thiết kế áp dụng cách tiếp cận lấy người dùng làm
 - [x] Hoàn thiện báo cáo đồ án.
 
 ## 6. Sản phẩm
-- **Prototype Figma:** Cập nhật sau khi hoàn thành.
+- **Prototype Figma:** (https://www.figma.com/design/vLD3dYxhcZeJGUajFGZzOM/Mobile-Prototype--Copy-?node-id=0-1&t=xRrINJPI5UYL26NB-1)
 - **Báo cáo đồ án:** Cập nhật sau khi hoàn thiện.
 - **Poster đồ án:** Dự kiến thực hiện để trình bày kết quả đồ án.
 
