@@ -29,7 +29,7 @@ Quá trình thiết kế áp dụng cách tiếp cận lấy người dùng làm
 ## 6. Sản phẩm
 
 - **Prototype Figma:** [Xem prototype trên Figma](https://www.figma.com/design/vLD3dYxhcZeJGUajFGZzOM/Mobile-Prototype--Copy-?node-id=0-1&t=xRrINJPI5UYL26NB-1)
-- **Báo cáo đồ án:** [bao-cao/DoAnCS_LeThuyDiem.pdf](bao-cao/DoAnCSN_LeThuyDiem.pdf)
-- **Poster đồ án:** [poster/Poster_DoAnCSN.pdf](poster/Poster_DoAnCSN.pdf)
+- **Báo cáo đồ án:** [DoAnCSN_LeThuyDiem.pdf](DoAnCSN_LeThuyDiem.pdf)
+- **Poster đồ án:** [Poster_DoAnCSN.pdf](Poster_DoAnCSN.pdf)
 
 
